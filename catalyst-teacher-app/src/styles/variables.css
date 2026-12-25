@@ -1,0 +1,74 @@
+/* =================================
+   CATALYST TEACHER APP DESIGN SYSTEM
+================================= */
+
+/* LIGHT MODE + EMERALD */
+:root,
+[data-theme="light"] {
+    color-scheme: light;
+
+    --accent-color: #16865B;
+    --accent-hover: #116B48;
+    --accent-soft: #E5F3EB;
+    --button-text: #FFFFFF;
+
+    --page-bg: #F5F8F6;
+    --surface-color: #FFFFFF;
+    --secondary-bg: #EDF3EF;
+
+    --text-primary: #19372D;
+    --text-secondary: #64756D;
+    --text-muted: #89978F;
+
+    --border-color: #DFE8E1;
+
+    --dropdown-shadow: 0 8px 25px rgba(20, 55, 40, 0.10);
+
+    --spacing-unit: 1;
+
+    --logo-outline: #157A43;
+    --logo-center: #A8E0B8;
+    --logo-dot: #109848;
+}
+
+/* DARK MODE + CHAMPAGNE */
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --accent-color: #D6C09A;
+    --accent-hover: #C4AC83;
+    --accent-soft: #39372F;
+    --button-text: #20221F;
+
+    --page-bg: #171D26;
+    --surface-color: #222B37;
+    --secondary-bg: #2D3745;
+
+    --text-primary: #F0EDE6;
+    --text-secondary: #B8B6AE;
+    --text-muted: #92969B;
+
+    --border-color: #3A4553;
+
+    --dropdown-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+    --logo-outline: #D6C09A;
+    --logo-center: #786B52;
+    --logo-dot: #E8D5B1;
+}
+
+/* COMFORTABLE LAYOUT */
+[data-density="comfortable"] {
+    --content-gap: 24px;
+    --card-padding: 24px;
+    --section-gap: 28px;
+    --control-height: 46px;
+}
+
+/* COMPACT LAYOUT */
+[data-density="compact"] {
+    --content-gap: 14px;
+    --card-padding: 16px;
+    --section-gap: 18px;
+    --control-height: 40px;
+}

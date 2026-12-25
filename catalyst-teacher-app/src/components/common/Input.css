@@ -1,0 +1,99 @@
+.input-field {
+    width: 100%;
+    font-family: inherit;
+}
+
+.input-label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.input-required {
+    color: #dc3545;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 42px;
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-wrapper:focus-within {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.input-wrapper.has-error {
+    border-color: #dc3545;
+}
+
+.app-input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-primary);
+    font: inherit;
+    font-size: 14px;
+}
+
+.app-input::placeholder {
+    color: var(--text-muted);
+}
+
+.app-input:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.input-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--text-muted);
+}
+
+.input-icon.left {
+    padding-left: 12px;
+}
+
+.input-icon.right {
+    padding-right: 12px;
+}
+
+.password-toggle {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    color: var(--accent-color);
+}
+
+.input-error,
+.input-helper {
+    margin: 5px 0 0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.input-error {
+    color: #dc3545;
+}
+
+.input-helper {
+    color: var(--text-muted);
+}

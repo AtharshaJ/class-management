@@ -1,0 +1,107 @@
+/* =====================================
+   CATALYST TEACHER APP
+   RESPONSIVE DESIGN SYSTEM
+===================================== */
+
+/* Mobile */
+:root {
+    --page-padding: 14px;
+    --content-max-width: 100%;
+    --grid-columns: 1;
+    --font-scale: 1;
+}
+
+/* Small mobile */
+@media (max-width: 359px) {
+    :root {
+        --page-padding: 12px;
+        --font-scale: 0.95;
+    }
+}
+
+/* Large mobile */
+@media (min-width: 360px) {
+    :root {
+        --page-padding: 16px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 576px) {
+    :root {
+        --page-padding: 22px;
+        --content-max-width: 100%;
+        --grid-columns: 2;
+    }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+    :root {
+        --page-padding: 30px;
+        --content-max-width: 1440px;
+        --grid-columns: 3;
+    }
+}
+
+/* Large desktop */
+@media (min-width: 1440px) {
+    :root {
+        --page-padding: 36px;
+    }
+}
+
+/* Global sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-width: 320px;
+    scroll-behavior: smooth;
+}
+
+body,
+#root {
+    width: 100%;
+    min-width: 320px;
+    max-width: 100%;
+    margin: 0;
+}
+
+/* Flexible media */
+img,
+video,
+svg {
+    max-width: 100%;
+}
+
+/* Prevent grid and flex children from forcing overflow */
+.flex-item,
+.grid-item {
+    min-width: 0;
+}
+
+/* Responsive form controls */
+input,
+select,
+textarea,
+button {
+    max-width: 100%;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,77 @@
+.app-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    border-radius: 20px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.app-badge.small {
+    padding: 3px 8px;
+    font-size: 10px;
+}
+
+.app-badge.medium {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* Default */
+.app-badge.default {
+    background: var(--secondary-bg);
+    color: var(--text-secondary);
+}
+
+/* Success */
+.app-badge.success {
+    background: #E4F4E9;
+    color: #187344;
+}
+
+/* Warning */
+.app-badge.warning {
+    background: #FFF3D9;
+    color: #946200;
+}
+
+/* Danger */
+.app-badge.danger {
+    background: #FCE8E8;
+    color: #B42318;
+}
+
+/* Info */
+.app-badge.info {
+    background: #E5EFFB;
+    color: #245A91;
+}
+
+/* Dark theme adjustments */
+[data-theme="dark"] .app-badge.success {
+    background: #203D31;
+    color: #8FD5A8;
+}
+
+[data-theme="dark"] .app-badge.warning {
+    background: #453A26;
+    color: #E9C77D;
+}
+
+[data-theme="dark"] .app-badge.danger {
+    background: #492D32;
+    color: #F2A0A0;
+}
+
+[data-theme="dark"] .app-badge.info {
+    background: #263B50;
+    color: #A4C9EE;
+}

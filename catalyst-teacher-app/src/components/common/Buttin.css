@@ -1,0 +1,73 @@
+.app-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.app-button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.app-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Sizes */
+.app-button.small {
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+.app-button.medium {
+    padding: 10px 17px;
+    font-size: 14px;
+}
+
+.app-button.large {
+    padding: 13px 22px;
+    font-size: 15px;
+}
+
+.app-button.full-width {
+    width: 100%;
+}
+
+/* Variants */
+.app-button.primary {
+    background: var(--accent-color);
+    color: var(--button-text, #ffffff);
+}
+
+.app-button.primary:hover:not(:disabled) {
+    filter: brightness(0.93);
+}
+
+.app-button.secondary {
+    background: var(--secondary-bg);
+    color: var(--text-primary);
+}
+
+.app-button.outline {
+    background: transparent;
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.app-button.danger {
+    background: #dc3545;
+    color: #ffffff;
+}
+
+.app-button.danger:hover:not(:disabled) {
+    background: #bd2635;
+}
