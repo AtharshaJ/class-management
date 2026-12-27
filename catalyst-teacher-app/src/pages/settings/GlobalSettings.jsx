@@ -11,6 +11,7 @@ import {
 
 import PageContainer from "../../components/layout/PageContainer";
 import Card from "../../components/common/Card";
+import AppearanceSettings from "./AppearanceSettings";
 
 import "./GlobalSettings.css";
 
@@ -95,18 +96,21 @@ function GlobalSettings() {
                             <p>{currentSection?.description}</p>
                         </div>
                     </div>
+                    {activeSection === "appearance" ? (
+                        <AppearanceSettings />
+                    ) : (
+                        <div className="settings-placeholder">
+                            <div className="settings-placeholder-icon">
+                                <Settings size={26} />
+                            </div>
 
-                    <div className="settings-placeholder">
-                        <div className="settings-placeholder-icon">
-                            <Settings size={26} />
+                            <h4>Configure your settings</h4>
+                            <p>
+                                This section is ready for its settings controls.
+                                We'll build each section individually.
+                            </p>
                         </div>
-
-                        <h4>Configure your settings</h4>
-                        <p>
-                            This section is ready for its settings controls.
-                            We'll build each section individually.
-                        </p>
-                    </div>
+                    )}
                 </Card>
             </div>
         </PageContainer>

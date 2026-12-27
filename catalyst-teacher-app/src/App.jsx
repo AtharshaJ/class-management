@@ -4,6 +4,7 @@ import { useState } from "react";
 import AppHeader from "./components/layout/AppHeader";
 import FloatingNavigation from "./components/layout/FloatingNavigation";
 import PageContainer from "./components/layout/PageContainer";
+import PageTransition from "./components/common/PageTransition";
 import GlobalSettings from "./pages/settings/GlobalSettings";
 
 function App() {
@@ -41,18 +42,22 @@ function App() {
       />
 
       <div key={activePage} className="page-transition">
-        {activePage === "settings" ? (
-          <GlobalSettings />
-        ) : (
-          <PageContainer
-            title={pageTitles[activePage]}
-            subtitle="Welcome to your Catalyst Chemistry teaching workspace."
-          >
-            <p>Your workspace is getting ready.</p>
-          </PageContainer>
-        )}
+        <PageTransition pageKey={activePage}>
+          {activePage === "settings" ? (
+            <GlobalSettings />
+          ) : (
+            <PageContainer
+              title={pageTitles[activePage]}
+              subtitle="Welcome to your Catalyst Chemistry teaching workspace."
+            >
+              <p>Your workspace is getting ready.</p>
+            </PageContainer>
+          )}
+        </PageTransition>
       </div>
+
     </div>
+
   );
 }
 

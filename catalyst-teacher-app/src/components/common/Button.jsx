@@ -1,5 +1,5 @@
 
-import Loader from "./Loader";
+import Loader from "./loader";
 import "./Button.css";
 
 function Button({
